@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="all">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Best WordPress themes. Custom theme development &amp; theme customization. E-Commerce development.">
+
+    <title>AjdeThemes - WordPress website development &amp; customization</title>
+
+    <link rel="stylesheet" href="assets/css/vendors/bootstrap-reboot.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="home">
+    <div class="grid">
+        <header class="col-1">
+            <div class="brand-cta">
+                <img class="logo" src="assets/images/ajdethemes-logo.png" alt="AjdeThemes - Logo | WordPress theme development &amp; customization">
+                <div class="text-wrapper">
+                    <a class="cta-brand-contact" href="mailto:hello@ajdethemes.com">hello@ajdethemes.com</a>
+                    <img class="arrow" src="assets/images/arrow.svg" alt="Arrow">
+                    <h1>Need customization help<br/> or a custom solution?</h1>
+                </div>
+            </div><!-- end of .brand-cta -->
+        </header><!-- end of .col-1 -->
+    
+        <main class="themes-list col-2">
+    
+            <!-- Adri - Consulting -->
+            <div class="t-item">
+                <div class="img-wrapper">
+                    <a href="https://1.envato.market/q52Yg" target="_blank">
+                        <img src="assets/images/previews/adri-consulting.jpg" alt="Adri - Professional business, consulting  WordPress theme for your business.">
+                    </a>
+                </div>
+                <ul class="t-item-control">
+                    <li><a href="https://1.envato.market/q52Yg" target="_blank">Buy now</a></li>
+                    <li><a href="https://adri-wp.ajdethemes.com/" target="_blank">Live preview</a></li>
+                    <li><a href="https://docs.ajdethemes.com/adri" target="_blank">Documentation</a></li>
+                    <li><a href="mailto:support@ajdethemes.com">Support</a></li>
+                </ul>
+            </div><!-- end of .t-item -->
+            
+            <!-- Definity - WordPress -->
+            <div class="t-item">
+                <div class="img-wrapper">
+                    <a href="https://1.envato.market/gZr52" target="_blank">
+                        <img src="https://ajdethemes.com/assets/images/previews/definity-wp.jpg" alt="Definity - Creative Multi-Purpose WordPress Theme">
+                    </a>
+                </div>
+                <ul class="t-item-control">
+                    <li><a href="https://1.envato.market/gZr52" target="_blank">Buy now</a></li>
+                    <li><a href="https://definity-wp.ajdethemes.com/" target="_blank">Live preview</a></li>
+                    <li><a href="https://docs.ajdethemes.com/definity-wp" target="_blank">Documentation</a></li>
+                    <li><a href="mailto:support@ajdethemes.com">Support</a></li>
+                </ul>
+            </div><!-- end of .t-item -->
+            
+            <!-- Definity - HTML -->
+            <div class="t-item">
+                <div class="img-wrapper">
+                    <a href="https://1.envato.market/oEGJE" target="_blank">
+                        <img src="https://ajdethemes.com/assets/images/previews/definity-html.png" alt="Definity - Creative Multi-Purpose HTML Template">
+                    </a>
+                </div>
+                <ul class="t-item-control">
+                    <li><a href="https://1.envato.market/oEGJE" target="_blank">Buy now</a></li>
+                    <li><a href="https://definity-html.ajdethemes.com/" target="_blank">Live preview</a></li>
+                    <li><a href="https://docs.ajdethemes.com/definity-html" target="_blank">Documentation</a></li>
+                    <li><a href="mailto:support@ajdethemes.com">Support</a></li>
+                </ul>
+            </div><!-- end of .t-item -->
+        </main><!-- end of .theme-list -->
+    </div><!-- end of .grid -->
+
+    <aside class="cta-newsletter">
+        <div class="grid">
+            <div class="col-2" style="margin-left: auto;">
+
+                <h3>New <b>theme</b> is coming soon, be first to<br/> know when is live.</h3>
+                <form action="#" method="post">
+                    <div class="f-control">
+                        <input type="email" name="email" class="required email" id="ajde-email" placeholder="Enter your email" required>
+                        <button class="f-input-btn">Notify me!</button>
+                    </div>
+                </form>
+
+            </div><!-- end of .col-2 -->
+        </div><!-- end of .grid -->
+    </aside><!-- end of .t-cta -->
+    
+    <footer>
+        <div class="grid">
+            <div class="col-2" style="margin-left: auto;">
+
+                <small><a href="https://ajdethemes.com">ajdethemes.com</a> © 2024</small>
+
+            </div><!-- end of .col-2 -->
+        </div><!-- end of .grid -->
+    </footer>
+</body>
+</html>

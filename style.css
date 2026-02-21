@@ -1,0 +1,55 @@
+/* Conteneur logo et texte KAIROUAN */
+.navbar .d-flex {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Centrer le texte KAIROUAN sous le logo */
+.navbar .navbar-brand img {
+    width: 100px;
+    height: 100px; 
+}
+
+.text{
+    text-align: left;
+    line-height: unset;
+    margin-left: 100px;
+}
+h1, h6 {
+    line-height: 1;
+}
+/* Style par défaut des boutons */
+.nav-link {
+    color: rgb(193, 119, 28);
+}
+
+/* Effet lorsque le bouton est survolé */
+.nav-link:hover {
+    color: #f4c82b;
+    background-color: #b48b05;  /* Couleur de survol */
+}
+
+
+.preview {
+    border: 2px solid #8b5a2b;
+    width: 300px;
+    height: 300px;
+    background-color: #deb887;
+    color: #333;
+    margin: auto; /* Centrage automatique de l'élément sur la page */
+}
+        .preview img { /* styliser les images qui se trouvent à l'intérieur d'un conteneur avec la classe preview*/
+            max-width: 100%;/* limiter la largeur maximale d'un élément*/
+            max-height: 100%;
+            position: absolute;/* positionne un élément par rapport à son containing block*/
+        }
+        
+        .preview span { /*styliser les balises <span> qui se trouvent à l'intérieur d'un élément avec la classe preview*/
+            font-size: 20px;
+           text-align: center;
+       }
+        .form-section {
+            margin-top: 20px;
+        }
+
